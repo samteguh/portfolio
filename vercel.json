@@ -3,9 +3,15 @@
   "buildCommand": null,
   "installCommand": null,
   "framework": null,
+  "rewrites": [
+    {
+      "source": "/CV-SamuelTeguh.pdf",
+      "destination": "/CV-SamuelTeguh.pdf"
+    }
+  ],
   "headers": [
     {
-      "source": "/(.*).pdf",
+      "source": "/CV-SamuelTeguh.pdf",
       "headers": [
         {
           "key": "Content-Type",
@@ -13,7 +19,7 @@
         },
         {
           "key": "Content-Disposition",
-          "value": "attachment"
+          "value": "attachment; filename=\"CV-SamuelTeguh.pdf\""
         }
       ]
     }
