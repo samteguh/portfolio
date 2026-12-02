@@ -77,7 +77,8 @@
       color: var(--text-light); margin-bottom: 1.2rem;
     }
     .hero-desc { color: var(--text-light); margin-bottom: 2rem; }
-    .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .hero-buttons { display: flex; gap: 10px; flex-wrap: wrap; align-items: center;}
+    .hero-buttons .btn {padding: 0.6rem 1.2rem; font-size: 0,85rem;}
     .hero-image img {
       border-radius: 50%; width: 320px; height: 320px;
       object-fit: cover; margin: 0 auto;
@@ -87,10 +88,14 @@
 
     /* BUTTONS */
     .btn {
-      display: inline-block; padding: 0.8rem 1.8rem;
-      border-radius: 50px; font-weight: 600;
-      transition: 0.3s; cursor: pointer;
+      display: inline-block;
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: 0.3s;
+      cursor: pointer;
       border: 2px solid transparent;
+      text-align: center;
     }
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); }
@@ -287,18 +292,25 @@
       background: var(--bg); border-radius: var(--radius);
       overflow: hidden; box-shadow: var(--shadow);
       transition: transform 0.3s;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
     }
     .project-card:hover { transform: translateY(-5px); }
     .project-card img {
       width: 100%; height: 200px; object-fit: cover;
       background: linear-gradient(135deg, #69abce, #a855f7);
     }
-    .project-info { padding: 1.5rem; }
+    .project-info { 
+      padding: 1.5rem; display: flex;
+      flex-direction: column;
+      flex-grow: 1
+    }
     .project-info h3 { margin-bottom: 0.5rem; }
     .project-info p {
       font-size: 0.9rem; color: var(--text-light); margin-bottom: 1rem;
     }
-    .project-link { color: var(--primary); font-weight: 600; }
+    .project-link { color: var(--primary); font-weight: 600; font-size: 0.85rem; transition: 0.3s; margin-top: auto; padding-top: 1rem;}
 
     /* CONTACT */
     .contact-content {
@@ -439,3 +451,161 @@
         display: none;
       }
     }
+
+/* =========================================
+   STYLE UNTUK HALAMAN DETAIL PROJECT
+   ========================================= */
+
+/* Navbar Back */
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-light);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.btn-back:hover { 
+  color: var(--primary); 
+}
+
+/* Konten Detail Project */
+.project-detail {
+  padding: 4rem 0;
+}
+
+/* Header (Judul & Meta) */
+.project-header {
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+.project-title {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.project-meta {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  color: var(--text-light);
+  font-size: 0.9rem;
+  flex-wrap: wrap;
+}
+
+/* Gambar Utama */
+.project-image-main {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  margin-bottom: 3rem;
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+}
+
+/* Grid 2 Kolom */
+.project-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+}
+
+/* Bagian Kiri: Penjelasan */
+.project-description h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+}
+.project-description h2:first-child {
+  margin-top: 0;
+}
+.project-description p {
+  color: var(--text-light);
+  margin-bottom: 1.2rem;
+}
+.project-description ul {
+  margin-left: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-light);
+}
+.project-description li {
+  margin-bottom: 0.5rem;
+}
+
+/* Bagian Kanan: Sidebar Info */
+.project-sidebar {
+  background: var(--bg-alt);
+  padding: 1.8rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  height: fit-content;
+}
+.sidebar-item {
+  margin-bottom: 1.5rem;
+}
+.sidebar-item:last-child {
+  margin-bottom: 0;
+}
+.sidebar-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-light);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+.sidebar-value {
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* Tag Teknologi */
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.tech-tag {
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  .tech-tag { 
+    color: #fff; 
+  }
+}
+
+/* Tombol Kunjungi Website */
+.btn-website {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  padding: 0.8rem;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 50px;
+  font-weight: 600;
+  margin-top: 2rem;
+  transition: 0.3s;
+}
+.btn-website:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* Responsive Mobile */
+@media (max-width: 768px) {
+  .project-title { 
+    font-size: 2rem; 
+  }
+  .project-content-grid {
+    grid-template-columns: 1fr; 
+    gap: 2rem;
+  }
+}
