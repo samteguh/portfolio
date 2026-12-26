@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>suplaihub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">samteguh<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#about">About Me</a></li>
+        <li><a href="index.html#skills">Skill</a></li>
+        <li><a href="index.html#projects">Project</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li class="nav-cta">
+          <a href="/CV-SamuelTeguh.pdf" download="CV-SamuelTeguh.pdf" class="btn btn-accent3">Download CV</a>
+        </li>
+      </ul>
+
+      <a href="/CV-SamuelTeguh.pdf" download="CV-SamuelTeguh.pdf" class="btn btn-accent3 nav-cv-desktop">Download CV</a>
+
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO PROJECT DENGAN BACKGROUND GAMBAR -->
+    <section class="pd-hero">
+      <div class="pd-hero-bg">
+        <img src="https://res.cloudinary.com/oenhpxrr/image/upload/v1797755832/Screenshot_2026-12-20_153658.png" alt="Diecaster Background">
+      </div>
+      <div class="pd-hero-overlay"></div>
+
+      <div class="container pd-hero-content">
+        <a href="index.html#projects" class="back-link">← Kembali ke Project</a>
+
+        <div class="pd-tags">
+          <span class="tag">Kotlin</span>
+          <span class="tag">Typescript</span>
+        </div>
+
+        <h1>suplaihub</h1>
+        <p class="pd-subtitle">
+          Aplikasi yang menghubungkan langsung client dengan supplier.
+        </p>
+        
+      </div>
+    </section>
+
+    <!-- KONTEN: OVERVIEW + FITUR (KIRI) & SIDEBAR STICKY (KANAN) -->
+    <section class="pd-content">
+      <div class="container pd-content-grid">
+
+        <div class="pd-main">
+          <h2>Overview</h2>
+          <p>
+            suplaihub adalah aplikasi Android yang dirancang untuk menghubungkan langsung
+            client dengan supplier untuk keperluan pribadi maupun bisnis.
+          </p>
+          <p>
+            Fokus utama proyek ini adalah mempermudah client menemukan supplier yang berkualitas
+            dan terpercaya.
+          </p>
+
+          <h2>Fitur Utama</h2>
+          <ul class="pd-list">
+            <li>Client dapat mencari barang atau supplier</li>
+            <li>Client dapat mencari sesuai kategori yang ada</li>
+            <li>Client dapat memasukkan barang ke keranjang belanja</li>
+            <li>Supplier dapat tambah produk baru atau edit produk yang sudah ada</li>
+          </ul>
+        </div>
+
+        <aside class="pd-sidebar">
+          <div class="sidebar-card">
+            <h3>Teknologi</h3>
+            <div class="pd-tags">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Typescript</span>
+            </div>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Peran</h3>
+            <p>Front-End Developer</p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      Samuel Teguh 2026.
+    </div>
+  </footer>
+
+<script>
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+
+  burger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    burger.classList.toggle('open');
+    burger.setAttribute('aria-expanded', navLinks.classList.contains('open'));
+  });
+
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+</body>
+</html>

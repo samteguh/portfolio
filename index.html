@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Samuel Teguh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container nav">
+      <div class="logo">samteguh<span>.</span></div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skill</a></li>
+        <li><a href="#projects">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <!-- Download CV versi menu (muncul di HP) -->
+        <li class="nav-cta">
+          <a href="/CV-SamuelTeguh.pdf" download="CV-SamuelTeguh.pdf" class="btn btn-accent3">Download CV</a>
+        </li>
+      </ul>
+
+      <!-- Download CV versi desktop (disembunyikan di HP) -->
+      <a href="/CV-SamuelTeguh.pdf" download="CV-SamuelTeguh.pdf" class="btn btn-accent3 nav-cv-desktop">Download CV</a>
+
+      <!-- Tombol Burger -->
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <h1>Halo, saya<span class="grad"><br>Samuel Teguh.</span></h1>
+        <br>
+        <p>UI/UX Designer, Front-End Developer, and Quality Assurance</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Lihat Project</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="https://res.cloudinary.com/oenhpxrr/image/upload/v1790739137/FotoProfile.jpg" alt="Foto Profil" class="avatar">
+        <h3>Samuel Teguh</h3>
+        <div class="role">
+          Computer Science Undergraduate
+        </div>
+        <div class="status-line">
+          <span class="status-text">
+            Binus University
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">About Me</div>
+    </div>
+
+    <div class="about-timeline">
+
+      <div class="about-item">
+        <div class="about-dot"></div>
+        <div class="about-card">
+          <span class="about-year">2024-2028</span>
+          <div class="about-place">Bina Nusantara University</div>
+          <p>Undergraduate Computer Science</p>
+          <p>IPK 3.45</p>
+        </div>
+      </div>
+
+      <div class="about-item">
+        <div class="about-dot"></div>
+        <div class="about-card">
+          <span class="about-year">2021-2024</span>
+          <div class="about-place">SMAK 5 Penabur</div>
+          <p>IPA</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Skill</div>
+        <h2>Apa yang Saya Kuasai</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="icon">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Figma</p>
+        </div>
+        <div class="skill-card">
+          <div class="icon">⚡</div>
+          <h3>Front-End Development</h3>
+          <p>Kotlin, Flutter, HTML, and CSS</p>
+        </div>
+        <div class="skill-card">
+          <div class="icon">🛠</div>
+          <h3>Quality Assurance</h3>
+          <p>Manual Testing and Automated Testing (Selenium Webdriver)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Project</div>
+        <h2>Proyek Terbaru</h2>
+        <p>Beberapa proyek yang pernah saya kerjakan.</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project">
+          <img src="https://res.cloudinary.com/oenhpxrr/image/upload/v1797755832/Screenshot_2026-12-20_153658.png" alt="diecaster" class="project-thumb">
+          <div class="project-body">
+            <div class="tags"><span class="tag">Laravel Blade</span><span class="tag">PHP</span><span class="tag">SCSS</span></div>
+            <h3>Diecaster</h3>
+            <p>Website forum untuk pecinta diecast.</p>
+            <a href="diecaster.html" class="link">Lihat Proyek →</a>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="https://res.cloudinary.com/oenhpxrr/image/upload/v1790739301/SahabatTuli.png" alt="SahabatTuli" class="project-thumb">
+          <div class="project-body">
+            <div class="tags"><span class="tag">Flutter</span><span class="tag">Typescript</span></div>
+            <h3>SahabatTuli</h3>
+            <p>Aplikasi yang dapat membantu tunarungu dalam berkomunikasi dengan orang lain.</p>
+            <a href="sahabattuli.html" class="link">Lihat Proyek →</a>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="https://res.cloudinary.com/oenhpxrr/image/upload/v1792816633/Screenshot_2026-10-24_113556.png" alt="DataDiecast" class="project-thumb">
+          <div class="project-body">
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+            <h3>DataDiecast</h3>
+            <p>Aplikasi inventory untuk membantu pendataan diecast.</p>
+            <a href="datadiecast.html" class="link">Lihat Proyek →</a>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="https://res.cloudinary.com/oenhpxrr/image/upload/v1792816868/Screenshot_2026-10-24_114052.png" alt="suplaihub" class="project-thumb">
+          <div class="project-body">
+            <div class="tags"><span class="tag">Kotlin</span><span class="tag">Typescript</span></div>
+            <h3>suplaihub</h3>
+            <p>Platform yang menghubungkan supplier dengan client.</p>
+            <a href="suplaihub.html" class="link">Lihat Proyek →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2>Contact Me</h2>
+        <p>Kontak saya melalui beberapa media di bawah ini untuk lebih lanjut.</p>
+        <div class="hero-actions">
+          <a href="mailto:samuelteguh054@gmail.com" class="btn btn-accent3">Email</a>
+          <a href="https://www.linkedin.com/in/samuel-teguh-443459326/" class="btn btn-outline">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      Samuel Teguh 2026.
+    </div>
+  </footer>
+
+<script>
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+
+  burger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    burger.classList.toggle('open');
+    burger.setAttribute('aria-expanded', navLinks.classList.contains('open'));
+  });
+
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+</body>
+</html>
